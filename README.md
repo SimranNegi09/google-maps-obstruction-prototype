@@ -11,3 +11,4 @@ It is an independent concept with sample data. It is not a Google product and do
 3. See the contextual warning. The wording changes with your vehicle and the obstruction type: only an SUV driver with a "parked vehicle" report gets the larger-vehicle message.
 4. Choose "Continue cautiously" or "Review an alternative route". There is no automatic reroute.
 
+Live link : https://simrannegi09.github.io/google-maps-obstruction-prototype/
